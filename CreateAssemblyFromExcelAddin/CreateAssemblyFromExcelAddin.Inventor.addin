@@ -11,4 +11,5 @@
   <SupportedSoftwareVersionGreaterThan>30..</SupportedSoftwareVersionGreaterThan>
   <DataVersion>1</DataVersion>
   <UserInterfaceVersion>1</UserInterfaceVersion>
+  <UseInventorAssemblyContext>0</UseInventorAssemblyContext>
 </Addin>
